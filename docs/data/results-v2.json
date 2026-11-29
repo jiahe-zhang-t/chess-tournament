@@ -1,0 +1,27 @@
+{
+  "published": true,
+  "format": "gzip-parts-v1",
+  "bytes": 1118398,
+  "sha256": "d4d3365bb7afb9102cdfb5b2faf8cb73698e584a49d65800837b2fe3af51a5c0",
+  "parts": [
+    "results-v2-parts/part-01.bin",
+    "results-v2-parts/part-02.bin",
+    "results-v2-parts/part-03.bin",
+    "results-v2-parts/part-04.bin",
+    "results-v2-parts/part-05.bin",
+    "results-v2-parts/part-06.bin",
+    "results-v2-parts/part-07.bin",
+    "results-v2-parts/part-08.bin",
+    "results-v2-parts/part-09.bin",
+    "results-v2-parts/part-10.bin",
+    "results-v2-parts/part-11.bin",
+    "results-v2-parts/part-12.bin",
+    "results-v2-parts/part-13.bin",
+    "results-v2-parts/part-14.bin",
+    "results-v2-parts/part-15.bin",
+    "results-v2-parts/part-16.bin",
+    "results-v2-parts/part-17.bin",
+    "results-v2-parts/part-18.bin",
+    "results-v2-parts/part-19.bin"
+  ]
+}
